@@ -26,7 +26,7 @@
 
 </div>
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <a href="https://hashnode.com/@abmdevx"><img src="https://skills.syvixor.com/api/icons?i=hashnode" /></a>&nbsp;
 <a href="mailto:abdullahbuttdevx@gmail.com"><img src="https://skills.syvixor.com/api/icons?i=gmail" /></a>&nbsp;
@@ -36,10 +36,6 @@
 ---
 
 ## 💻 About Me
-
-- 👨‍💻 **Software Engineer** passionate about building software.
-- ⚙️ Interested in **Backend Development & System Design.**
-- 🚀 Always learning, building, and exploring new technologies.
 
 ```diff
 + Passion = Building clean, practical, production-ready software
