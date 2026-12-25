@@ -50,161 +50,149 @@
 
 ## 🚀 Featured Projects
 
-### ☁️ BaaS Projects
+### 🌐 Full-Stack Web Apps
 
- <details>
-<summary><b>🧠 LearnMate | Peer Learning Platform</b></summary>
+<details>
+<summary><b>🎬 Streamline</b></summary>
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/streamline)
+
+**Key Features**
+
+- 🎥 Video uploads and creator studio
+- 💬 Posts, comments and likes
+- 🔔 Subscriptions and playlists
+- 🔐 Secure JWT authentication
+- 📊 Analytics dashboard
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>🎟️ Eventra</b></summary>
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/eventra)
+
+**Key Features**
+
+- 📅 Event creation and management
+- 📝 Registration with capacity limits
+- 🔐 JWT and role-based access
+- 🤖 AI event descriptions
+- 📚 Swagger API docs
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>🍽️ Restora</b></summary>
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/restora)
+
+**Key Features**
+
+- 🍔 Menu and table management
+- 📅 Reservations
+- 🛒 Order management
+- 📦 Inventory tracking
+- 📊 Reports and analytics
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>🎨 CollabBoard</b></summary>
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/collabboard)
+
+**Key Features**
+
+- 🎨 Real-time drawing
+- 👥 Multi-user collaboration
+- ⚡ Live sync with WebSockets
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>🧠 LearnMate</b></summary>
 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/learn-mate)
 
-A collaborative learning platform designed to connect students with compatible study partners based on their learning interests, skill levels, availability, and timezones.
-
 **Key Features**
 
-- 🤝 Personalized study partner discovery and matching
-- 👤 Customizable learning profiles and interests
-- 💚 Mutual-like connection system
-- 💬 Real-time private messaging
-- 🔔 Live notifications for likes, matches, and messages
-- 📊 Personalized learning dashboard
-- 🔐 Secure authentication and account management
-- 📱 Modern, responsive user interface
-- 💻 Interactive Coding Playground *(Coming Soon)*
+- 🤝 Study partner matching
+- 💬 Real-time messaging
+- 🔔 Live notifications
+- 📊 Personalized dashboard
 
 **Tech Stack**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat&logo=appwrite&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
 
 </details>
 
 ---
 
-### 🌐 Full-Stack Projects
+### 📱 Mobile Apps
 
 <details>
-<summary><b>🎟️ Eventra | Event Registration System</b></summary>
+<summary><b>🥗 BiteTrack</b></summary>
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/eventra)
-
-A full-stack event registration platform built with the MERN stack, featuring authentication, role-based access control, event management, registrations, AI-powered event descriptions, and interactive API documentation.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/bitetrack)
 
 **Key Features**
 
-- 👤 JWT authentication with access & refresh token flow
-- 🔐 Role-based access control with protected admin routes
-- 📅 Complete event creation and management
-- 📝 Event registration with capacity and duplicate-registration protection
-- 📊 Registration status and management
-- 🤖 AI-powered event descriptions using Google Gemini
-- 📚 Interactive Swagger / OpenAPI documentation
-- 🎨 Responsive dark-themed interface
+- 🍽️ Meal logging
+- 👀 Daily overview
+- 🔥 Streak tracking
 
 **Tech Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
-
-</details>
-
-<details>
-<summary><b>🎬 streamline | YouTube-like Social Platform</b></summary>
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/streamline)
-
-A full-stack social media and video-sharing platform inspired by YouTube and Twitter, built end to end in strict TypeScript. It features secure authentication, video management, social interactions, subscriptions, playlists, a creator studio, and media uploads, with a responsive light and dark interface.
-
-**Key Features**
-
-- 🔐 Secure auth: JWT access and refresh tokens in httpOnly cookies, with refresh-token rotation and reuse detection
-- 🛡️ Hardened API: Zod validation on every request, rate limiting, CSRF origin checks, helmet, and upload file-signature checks
-- 👤 User profiles, channels, watch history, and account management
-- 🎥 Video uploads with progress, thumbnails, publish/unpublish, and a creator Studio with channel stats
-- ☁️ Cloudinary-powered media storage
-- 🐦 Community posts with edit, delete, and bulk delete
-- 💬 Comments with pagination, editing, and likes
-- ❤️ Likes across videos, comments, and posts
-- 📂 Playlist creation and video management
-- 🔔 Channel subscriptions
-- 🔍 Search, sorting, and pagination, plus a trending page
-- 📊 Dashboard analytics using MongoDB aggregation pipelines
-- 📚 Swagger / OpenAPI API documentation
-- 🎨 Modern shadcn/ui interface with light, dark, and system themes
-- ✅ Unit and integration tests
-
-**Tech Stack**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)
-![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
-![Lucide](https://img.shields.io/badge/Lucide-F56565?style=flat&logo=lucide&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js_5-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat&logo=cloudinary&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
-
-</details>
-
-<details>
-<summary><b>🍽️ Restora | Restaurant Management System</b></summary>
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/restora)
-
-A full-stack restaurant management system for handling restaurant operations, including menu management, tables, reservations, orders, inventory, and reports.
-
-**Key Features**
-
-- 🔐 JWT authentication and authorization
-- 👤 User management with admin access control
-- 🍔 Menu and restaurant table management
-- 📅 Reservation management
-- 🛒 Order management
-- 📦 Inventory tracking
-- 📊 Restaurant reports and analytics
-- ✅ Request validation using Zod
-- 🚨 Centralized error handling
-- 🍪 Cookie-based authentication support
-
-**Tech Stack**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 
 </details>
 
@@ -213,102 +201,50 @@ A full-stack restaurant management system for handling restaurant operations, in
 ### 🧩 Chrome Extensions
 
 <details>
-<summary><b>📄 Docraft | AI Response to Document Converter</b></summary>
+<summary><b>📄 Docraft</b></summary>
 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/docraft)
-![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat&logo=googlechrome&logoColor=white)
-![MIT License](https://img.shields.io/badge/License-MIT-22C55E?style=flat)
-
-A local-first Chrome extension that transforms pasted AI responses into polished, editable Word, PDF, and Markdown documents.
 
 **Key Features**
 
-- 📄 Export to Word, PDF, and Markdown
-- ✍️ Full editing workspace with live preview
-- 🎨 Customizable document styling and layouts
-- 🧮 LaTeX formula rendering in PDF exports
-- 🔒 Privacy-focused with local processing
-- ⚡ Quick exports through a compact popup
+- 📄 Word, PDF and Markdown export
+- ✍️ Live preview editor
+- 🎨 Custom styles and layouts
+- 🔒 Local processing
 
 **Tech Stack**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=flat&logo=googlechrome&logoColor=white)
-![PDFMake](https://img.shields.io/badge/PDFMake-B40C0C?style=flat)
-![KaTeX](https://img.shields.io/badge/KaTeX-1A1A1A?style=flat)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
-![DOCX](https://img.shields.io/badge/Word_Documents-2B579A?style=flat&logo=microsoftword&logoColor=white)
 
 </details>
 
- <details>
-<summary><b>📞 1TapDial | Google Sheets to Google Voice</b></summary>
+<details>
+<summary><b>📞 1TapDial</b></summary>
 
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/1tapdial)
-![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat&logo=googlechrome&logoColor=white)
-![MIT License](https://img.shields.io/badge/License-MIT-22C55E?style=flat)
-
-A lightweight Chrome extension that detects phone numbers in Google Sheets and automatically sends them to Google Voice to initiate calls with a single click.
 
 **Key Features**
 
-- 📞 One-click dialing directly from Google Sheets
-- 🔍 Automatic phone number detection and normalization
-- 🔄 Seamless Google Voice integration
-- ⚡ Automatic dialer interaction
-- 🔌 Connection recovery and automatic reconnection
-- 🔒 Privacy-focused with no backend or data collection
+- 📞 One-click dialing from Sheets
+- 🔍 Phone number detection
+- 🔄 Google Voice integration
+- 🔒 No data collection
 
 **Tech Stack**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=flat&logo=googlechrome&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Chrome Extension](https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?style=flat&logo=googlechrome&logoColor=white)
 
 </details>
-
----
-
-### ⚡ Real-Time Projects
-
-<details>
-<summary><b>🎨 CollabBoard | Real-time Collaborative Whiteboard</b></summary>
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/abmdevx/collabboard)
-
-A real-time collaborative whiteboard that allows multiple users to draw, brainstorm, and share ideas together.
-
-**Key Features**
-
-- 🎨 Real-time collaborative drawing
-- 👥 Multi-user collaboration
-- ⚡ Live synchronization with WebSockets
-- ✏️ Interactive sketching using HTML Canvas
-- 💡 Brainstorming and idea sharing
-- 📱 Modern responsive interface
-
-**Tech Stack**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
-![Canvas API](https://img.shields.io/badge/Canvas_API-E34F26?style=flat&logo=html5&logoColor=white)
-
-</details>
-
----
 
 ## 🛠️ Tech Stack
 
