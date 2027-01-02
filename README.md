@@ -14,11 +14,11 @@
 
 ### 🌐 Web apps
 
-- 🎬 **[Streamline](https://github.com/abmdevx/streamline)** — Video platform with a creator studio, playlists and analytics
-- 🎟️ **[Eventra](https://github.com/abmdevx/eventra)** — Event management with roles, capacity limits and AI descriptions
-- 🍽️ **[Restora](https://github.com/abmdevx/restora)** — Menus, reservations, orders and inventory for restaurants
-- 🎨 **[CollabBoard](https://github.com/abmdevx/collabboard)** — A shared whiteboard with real-time drawing
-- 🧠 **[LearnMate](https://github.com/abmdevx/learn-mate)** — Study partner matching with live messaging
+- 💌 **[Anonly](https://github.com/abmdevx/anonly)** — Anonymous messaging through a personal link, with a dashboard and AI question suggestions
+- 🖥️ **[WinFolio](https://github.com/abmdevx/winfolio)** — A scroll-driven portfolio styled as a Windows XP desktop
+- 🧺 **[Packet Picnic](https://github.com/abmdevx/packet-picnic)** — Upload files and share them through unique download links
+- 🧠 **[LearnMate](https://github.com/abmdevx/learn-mate)** — Study partner matching by interests, goals and availability
+- 🤖 **[Notefall](https://github.com/abmdevx/notefall)** — Automation bot that finds and downloads course lectures from the TUF LMS
 
 ### 📱 Mobile
 
